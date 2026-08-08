@@ -1,0 +1,54 @@
+
+// Make the manifest the central object of the system. This gives you a single correlation object for the entire conversation lifecycle.
+{
+  "conversationId": "CONV-123456",
+  "businessDate": "2026-08-07",
+
+  "participants": [
+    {
+      "id": "TRADER001",
+      "role": "TRADER"
+    },
+    {
+      "id": "CLIENT001",
+      "role": "CLIENT"
+    }
+  ],
+
+  "startTime": "2026-08-07T09:32:11Z",
+  "endTime": "2026-08-07T09:48:52Z",
+
+  "audio": {
+    "fileName": "CONV-123456.wav",
+    "uri": "secure://audio/2026/08/07/CONV-123456.wav",
+    "checksum": "SHA256..."
+  },
+
+  "transcript": {
+    "fileName": "CONV-123456.txt",
+    "uri": "secure://transcript/2026/08/07/CONV-123456.txt",
+    "checksum": "SHA256..."
+  },
+
+  "metadata": {
+    "desk": "EQUITIES",
+    "region": "UK",
+    "source": "TRADE_FLOOR"
+  },
+
+  "processing": {
+    "ingestionStatus": "COMPLETED",
+    "transcriptionStatus": "COMPLETED",
+    "policyStatus": "COMPLETED"
+  },
+
+  "policyResult": {
+    "policyId": "MARKET_MANIPULATION_V1",
+    "matchedLexicons": [
+      "INSIDER_INFORMATION",
+      "PRICE_MANIPULATION"
+    ],
+    "riskScore": 87,
+    "suspicious": true
+  }
+}
