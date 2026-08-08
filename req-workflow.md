@@ -42,7 +42,7 @@ Workflow:
         ↓
     FEEDBACK LOOP
 
-Why this matters?
+#Why this matters?
 Suppose six months later Compliance asks:
 "Why was conversation CONV-123456 flagged?"
 You should be able to retrieve:
@@ -67,5 +67,28 @@ Timestamp in audio
 
 MS: https://learn.microsoft.com/hu-hu/purview/communication-compliance-policies?utm_source=chatgpt.com
 https://learn.microsoft.com/hu-hu/purview/trainable-classifiers-definitions#stock-manipulation
-https://chatgpt.com/c/6a7758cd-6148-83ee-935d-4d28720d0cf2
 
+#Store raw data separately from derived data:
+
+                DATA LAKE
+                   │
+       ┌───────────┼───────────┐
+       ▼           ▼           ▼
+      RAW        CURATED     RESULTS
+       │           │           │
+     audio      manifests    alerts
+     metadata   transcripts  scores
+     transcript             policy results
+
+#Security Architecture:
+
+Encryption at rest
+Encryption in transit
+RBAC
+Secrets management
+Audit logs
+Data retention
+Data masking
+PII protection
+Immutable raw storage
+Access monitoring
